@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# SQLite local databases
+*.db
+*.db-journal
+
+# Environment secrets
+.env
+.env*.local
+
+# System/IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
